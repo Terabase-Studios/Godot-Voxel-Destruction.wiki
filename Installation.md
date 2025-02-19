@@ -2,11 +2,9 @@
 
 Before installing the Teardown-like Destruction System, ensure that you have:
 
-* Godot 4.3 installed.
+* Godot 4.1+ installed.
 
-* A project set up with GDScript or C#.
-
-* Basic understanding of Godot's scene and resource system.
+* A project set up with GDScript or C#. Though addon is untested with C# and Godot's .net version
 
 ## Installation Steps
 
