@@ -10,7 +10,7 @@ Before installing the Teardown-like Destruction System, ensure that you have:
 
 ## Installation Steps
 
-1. The latest version from the official repository or a provided download link.
+1. Download the latest version from the official repository or a provided download link.
 
 1. Import into Godot
 
