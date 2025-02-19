@@ -12,12 +12,8 @@ Before installing the Teardown-like Destruction System, ensure that you have:
 
 1. Download the latest version from the official repository or a provided download link.
 
-1. Import into Godot
-
 1. Copy the addon folder into your project's res://addons/ directory.
-
-1. Open your project in Godot.
 
 1. Navigate to Project > Project Settings > Plugins.
 
-1. Locate Voxel Destruction Addon and enable it.
+1. Find Voxel Destruction Addon and enable it.
