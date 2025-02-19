@@ -21,7 +21,3 @@ Before installing the Teardown-like Destruction System, ensure that you have:
 1. Navigate to Project > Project Settings > Plugins.
 
 1. Locate Voxel Destruction Addon and enable it.
-
-## Next Steps
-
-Now that the addon is installed, proceed to the Usage Guide to start integrating it into your project.
