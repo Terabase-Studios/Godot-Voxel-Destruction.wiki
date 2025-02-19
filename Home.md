@@ -1,1 +1,13 @@
-Welcome to the Godot-Voxel-Destruction wiki!
+## Overview
+
+Welcome to the official documentation for a **Voxel Destruction System** for Godot 4.1+. This addon provides a flexible and efficient voxel-based destruction system, allowing you to create dynamic, destructible objects from **.vox imports**.
+
+## Features
+* **Custom importer** for .vox files
+
+* MultiMeshInstance3D for **high-performance** rendering.
+
+* Multiple **debri modes** for realism or performence.
+
+* Voxel **destruction nodes** for easy implimentation
+
