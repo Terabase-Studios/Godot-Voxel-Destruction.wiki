@@ -16,3 +16,4 @@ Welcome to the official documentation for a **Voxel Destruction System** for God
 * **Seamless integration** with Godot projects
 
 [Installation Guide](https://github.com/Terabase-Studios/Godot-Voxel-Destruction/wiki/Installation)
+![](https://github.com/Terabase-Studios/Godot-Voxel-Destruction/blob/main/Screenshots/Rigid%20Body%20Demo.png)
