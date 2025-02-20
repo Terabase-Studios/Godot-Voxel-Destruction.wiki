@@ -3,7 +3,7 @@
 The Voxel Object node is responsible for handling the voxel mesh, rendering, damage, and debris generation.
 ## Properties
 ### Debri - Debri generated when voxels are destroyed
-* Debri Type
+* **`Debri Type`**
   - **`None`**: No debri will generate
   - **`Rigid Body`**: Generate Static Bodies for debri, relistic but heavy performence impact
   - **`Multimesh`**: Generate a multimesh for debri, primitive physics with no collision but little performence impact.
@@ -25,8 +25,8 @@ Requires a CollisionShape3D as a child node with a SphereShape.
 ## Properties
 ### **Main** - No subgroup
 * **`Debri Type`**
-  - **Blacklist**: ALL voxel objects EXCEPT the specified group will be damaged
-  - **Whitelist**: ONLY voxel objects WITH the specified group will be damaged
+  - **`Blacklist`**: ALL voxel objects EXCEPT the specified group will be damaged
+  - **`Whitelist`**: ONLY voxel objects WITH the specified group will be damaged
 * **`Group`**: Group to Blacklist|Whitelist
 ### Damage - Damage to voxels
 * **`Base Damage`**: Initial damage
