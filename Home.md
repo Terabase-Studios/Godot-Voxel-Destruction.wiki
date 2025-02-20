@@ -2,6 +2,9 @@
 
 Welcome to the official documentation for a **Voxel Destruction System** for Godot 4.1+. This addon provides a flexible and efficient voxel-based destruction system, allowing you to create dynamic, destructible objects from **.vox imports**.
 
+***
+
+![](https://github.com/Terabase-Studios/Godot-Voxel-Destruction/blob/main/Screenshots/Rigid%20Body%20Demo.png)
 ## Features
 * **Custom importer** for .vox files
 
@@ -16,4 +19,3 @@ Welcome to the official documentation for a **Voxel Destruction System** for God
 * **Seamless integration** with Godot projects
 
 [Installation Guide](https://github.com/Terabase-Studios/Godot-Voxel-Destruction/wiki/Installation)
-![](https://github.com/Terabase-Studios/Godot-Voxel-Destruction/blob/main/Screenshots/Rigid%20Body%20Demo.png)
