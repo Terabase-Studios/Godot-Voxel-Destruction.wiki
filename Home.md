@@ -11,4 +11,8 @@ Welcome to the official documentation for a **Voxel Destruction System** for God
 
 * Voxel **destruction nodes** for easy implimentation
 
+* Adjustable **dithering effects** for added realism
+
+* **Seamless integration** with Godot projects
+
 [Installation Guide](https://github.com/Terabase-Studios/Godot-Voxel-Destruction/wiki/Installation)
