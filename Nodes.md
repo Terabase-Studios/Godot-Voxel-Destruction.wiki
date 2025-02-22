@@ -2,6 +2,8 @@
 ## Notes
 The Voxel Object node is responsible for handling the voxel mesh, rendering, damage, and debris generation.
 ## Properties
+### **Main** - No subgroup
+* **`Darkening`**: Toggle damage darkening affect
 ### Debri - Debri generated when voxels are destroyed
 * **`Debri Type`**
   - **`None`**: No debri will generate
@@ -18,6 +20,8 @@ The Voxel Object node is responsible for handling the voxel mesh, rendering, dam
 ### Resources - Stores primary resources
 * **`Voxel Resource`**: Contains information about voxels
 * **`Destruction Resource`**: Contains debri along with voxel health
+## Methods
+### `populate()` - Recreates mesh, generally called after dithering is changed
 # Voxel Damager
 ## Notes
 The Voxel Damager node is responsible for storing damage information and calling the damage function for each voxel.
@@ -34,5 +38,6 @@ Requires a CollisionShape3D as a child node with a SphereShape.
 ### Power - Velocity of launched debri divided by debri weight
 * **`Base Power`**: Initial power
 * **`Power Curve`**: Damage decay from left(center of power) to right(end of power)
+* **`Debri Knockback`**: Toggle StaticBody voxel debri knockback
 ## Methods
 ### `hit()` - Damages Voxels in voxel damager
