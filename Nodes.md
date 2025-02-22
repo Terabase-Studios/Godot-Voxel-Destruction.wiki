@@ -17,6 +17,8 @@ The Voxel Object node is responsible for handling the voxel mesh, rendering, dam
 * **`Light Dithering`**: Amount of lightening
 * **`Dithering Bias`**: Ratio of lighting to darkening
 * **`Dithering Seed`**: Seed used when dithering
+### Experimental - Unstable and/or Unoptimized features
+* **`Remove Floating Voxels`**: Destroys voxels not connected to the voxel main body
 ### Resources - Stores primary resources
 * **`Voxel Resource`**: Contains information about voxels
 * **`Destruction Resource`**: Contains debri along with voxel health
