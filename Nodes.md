@@ -3,6 +3,7 @@
 The Voxel Object node is responsible for handling the voxel mesh, rendering, damage, and debris generation.
 ## Properties
 ### **Main** - No subgroup
+* **`Invulnerable`**: Prevents VoxelObjects from taking damage
 * **`Darkening`**: Toggle damage darkening affect
 ### Debri - Debri generated when voxels are destroyed
 * **`Debri Type`**
