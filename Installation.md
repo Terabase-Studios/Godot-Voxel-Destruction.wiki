@@ -1,6 +1,6 @@
 ## Prerequisites
 
-Before installing the Teardown-like Destruction System, ensure that you have:
+Before installing th addon, ensure that you have:
 
 * Godot 4.3+ installed.
 
